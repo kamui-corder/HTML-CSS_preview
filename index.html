@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML & CSS チートシート</title>
+  <style>
+    body {
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background: #f7f7f7;
+      color: #333;
+    }
+    header {
+      background: #1a1a1a;
+      color: #fff;
+      padding: 15px 30px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    header h1 {
+      font-size: 22px;
+      margin: 0;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      margin: 0 12px;
+      color: #f39c12;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    main {
+      padding: 30px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    h2 {
+      font-size: 20px;
+      margin: 40px 0 15px;
+      border-left: 6px solid #f39c12;
+      padding-left: 10px;
+      background: #fff5e6;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 40px;
+      background: #fff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      font-size: 14px;
+      text-align: left;
+    }
+    th {
+      background: #f39c12;
+      color: #fff;
+    }
+    tr:nth-child(even) {
+      background: #fafafa;
+    }
+    code {
+      background: #eee;
+      padding: 2px 5px;
+      border-radius: 4px;
+      font-family: monospace;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HTML & CSS チートシート</h1>
+    <nav>
+      <a href="#css">CSS</a>
+      <a href="#html">HTML</a>
+    </nav>
+  </header>
+  <main>
+    <section id="css">
+      <h2>📌 CSS - 文字・フォント</h2>
+      <table>
+        <tr><th>プロパティ</th><th>値（例）</th><th>説明</th></tr>
+        <tr><td>color</td><td><code>#333</code>, <code>red</code>, <code>rgba(0,0,0,0.6)</code></td><td>文字色</td></tr>
+        <tr><td>font-size</td><td><code>16px</code>, <code>1.2em</code>, <code>120%</code></td><td>フォントサイズ</td></tr>
+        <tr><td>font-weight</td><td><code>normal</code>, <code>bold</code>, <code>300</code>, <code>700</code></td><td>文字の太さ</td></tr>
+        <tr><td>font-family</td><td><code>"Arial"</code>, <code>sans-serif</code></td><td>フォント種類</td></tr>
+        <tr><td>line-height</td><td><code>1.6</code>, <code>20px</code></td><td>行間</td></tr>
+        <tr><td>letter-spacing</td><td><code>2px</code>, <code>0.1em</code></td><td>文字間隔</td></tr>
+        <tr><td>text-align</td><td><code>left</code>, <code>center</code>, <code>right</code>, <code>justify</code></td><td>横方向の文字揃え</td></tr>
+        <tr><td>text-decoration</td><td><code>none</code>, <code>underline</code>, <code>line-through</code></td><td>下線・打消し線</td></tr>
+      </table>
+
+      <h2>📌 CSS - ボックスモデル</h2>
+      <table>
+        <tr><th>プロパティ</th><th>値（例）</th><th>説明</th></tr>
+        <tr><td>width</td><td><code>300px</code>, <code>50%</code>, <code>auto</code></td><td>幅</td></tr>
+        <tr><td>height</td><td><code>200px</code>, <code>auto</code>, <code>100vh</code></td><td>高さ</td></tr>
+        <tr><td>margin</td><td><code>10px</code>, <code>10px auto</code></td><td>外余白</td></tr>
+        <tr><td>padding</td><td><code>20px</code>, <code>10px 15px</code></td><td>内余白</td></tr>
+        <tr><td>border</td><td><code>1px solid #ccc</code></td><td>枠線</td></tr>
+        <tr><td>border-radius</td><td><code>8px</code>, <code>50%</code></td><td>角丸</td></tr>
+        <tr><td>box-shadow</td><td><code>0 4px 8px rgba(0,0,0,0.2)</code></td><td>影</td></tr>
+      </table>
+
+      <h2>📌 CSS - レイアウト・配置</h2>
+      <table>
+        <tr><th>プロパティ</th><th>値（例）</th><th>説明</th></tr>
+        <tr><td>display</td><td><code>block</code>, <code>inline</code>, <code>flex</code>, <code>grid</code>, <code>none</code></td><td>要素の表示形式</td></tr>
+        <tr><td>position</td><td><code>static</code>, <code>relative</code>, <code>absolute</code>, <code>fixed</code>, <code>sticky</code></td><td>位置指定</td></tr>
+        <tr><td>top / right / bottom / left</td><td><code>10px</code>, <code>50%</code></td><td>位置調整</td></tr>
+        <tr><td>z-index</td><td><code>1</code>, <code>10</code>, <code>9999</code></td><td>要素の重なり順</td></tr>
+        <tr><td>justify-content</td><td><code>flex-start</code>, <code>center</code>, <code>space-between</code></td><td>Flexbox 水平方向配置</td></tr>
+        <tr><td>align-items</td><td><code>flex-start</code>, <code>center</code>, <code>flex-end</code>, <code>stretch</code></td><td>Flexbox 垂直方向配置</td></tr>
+        <tr><td>flex</td><td><code>1</code>, <code>2</code>, <code>0 1 auto</code></td><td>Flexbox の伸縮比率</td></tr>
+      </table>
+
+      <h2>📌 CSS - 背景</h2>
+      <table>
+        <tr><th>プロパティ</th><th>値（例）</th><th>説明</th></tr>
+        <tr><td>background-color</td><td><code>#f9f9f9</code>, <code>transparent</code></td><td>背景色</td></tr>
+        <tr><td>background-image</td><td><code>url("img.jpg")</code></td><td>背景画像</td></tr>
+        <tr><td>background-size</td><td><code>auto</code>, <code>cover</code>, <code>contain</code></td><td>背景画像サイズ</td></tr>
+        <tr><td>background-position</td><td><code>center</code>, <code>top left</code>, <code>50% 50%</code></td><td>背景位置</td></tr>
+        <tr><td>background-repeat</td><td><code>no-repeat</code>, <code>repeat-x</code>, <code>repeat-y</code></td><td>背景繰り返し</td></tr>
+      </table>
+
+      <h2>📌 CSS - アニメーション・装飾</h2>
+      <table>
+        <tr><th>プロパティ</th><th>値（例）</th><th>説明</th></tr>
+        <tr><td>transition</td><td><code>all 0.3s ease</code>, <code>color 0.2s</code></td><td>スムーズな変化</td></tr>
+        <tr><td>transform</td><td><code>scale(1.1)</code>, <code>rotate(45deg)</code>, <code>translateX(20px)</code></td><td>要素変形</td></tr>
+        <tr><td>opacity</td><td><code>0</code> ～ <code>1</code></td><td>透明度</td></tr>
+        <tr><td>cursor</td><td><code>pointer</code>, <code>default</code>, <code>move</code></td><td>マウスカーソルの種類</td></tr>
+      </table>
+
+      <h2>📌 CSS - 疑似クラス</h2>
+      <table>
+        <tr><th>セレクタ</th><th>説明</th></tr>
+        <tr><td><code>a:hover</code></td><td>マウスを乗せたとき</td></tr>
+        <tr><td><code>a:active</code></td><td>クリックした瞬間</td></tr>
+        <tr><td><code>a:visited</code></td><td>訪問済みリンク</td></tr>
+        <tr><td><code>input:focus</code></td><td>フォームにフォーカスされたとき</td></tr>
+        <tr><td><code>nth-child(n)</code></td><td>子要素の順番を指定</td></tr>
+      </table>
+    </section>
+
+    <section id="html">
+<h2>📌 基本タグ</h2>
+<table>
+  <thead>
+    <tr><th>タグ</th><th>主な属性</th><th>値の例</th><th>説明</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>&lt;html&gt;</td><td>lang</td><td>ja, en</td><td>ページの言語指定</td></tr>
+    <tr><td>&lt;head&gt;</td><td>—</td><td>—</td><td>メタ情報を記述</td></tr>
+    <tr><td>&lt;body&gt;</td><td>—</td><td>—</td><td>ページ本文</td></tr>
+  </tbody>
+</table>
+
+<h2>📌 テキスト関連</h2>
+<table>
+  <thead>
+    <tr><th>タグ</th><th>主な属性</th><th>値の例</th><th>説明</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>&lt;h1&gt;〜&lt;h6&gt;</td><td>—</td><td>—</td><td>見出し（数字が大きいほど小見出し）</td></tr>
+    <tr><td>&lt;p&gt;</td><td>—</td><td>—</td><td>段落</td></tr>
+    <tr><td>&lt;span&gt;</td><td>class, id</td><td>"highlight"</td><td>インライン装飾用</td></tr>
+    <tr><td>&lt;a&gt;</td><td>href, target</td><td>"#", "https://...", "_blank"</td><td>リンク</td></tr>
+    <tr><td>&lt;br&gt;</td><td>—</td><td>—</td><td>改行</td></tr>
+    <tr><td>&lt;strong&gt;</td><td>—</td><td>—</td><td>強調（太字）</td></tr>
+    <tr><td>&lt;em&gt;</td><td>—</td><td>—</td><td>強調（斜体）</td></tr>
+  </tbody>
+</table>
+
+<h2>📌 画像・メディア</h2>
+<table>
+  <thead>
+    <tr><th>タグ</th><th>主な属性</th><th>値の例</th><th>説明</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>&lt;img&gt;</td><td>src, alt, width, height</td><td>"logo.png", "会社ロゴ"</td><td>画像表示</td></tr>
+    <tr><td>&lt;video&gt;</td><td>src, controls, autoplay, loop</td><td>"movie.mp4", controls</td><td>動画表示</td></tr>
+    <tr><td>&lt;audio&gt;</td><td>src, controls, loop</td><td>"music.mp3"</td><td>音声再生</td></tr>
+    <tr><td>&lt;iframe&gt;</td><td>src, width, height</td><td>"https://..."</td><td>埋め込みコンテンツ</td></tr>
+  </tbody>
+</table>
+
+<h2>📌 フォーム</h2>
+<table>
+  <thead>
+    <tr><th>タグ</th><th>主な属性</th><th>値の例</th><th>説明</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>&lt;form&gt;</td><td>action, method</td><td>"send.php", "post"</td><td>フォーム全体</td></tr>
+    <tr><td>&lt;input&gt;</td><td>type, name, value, placeholder</td><td>"text", "email", "submit"</td><td>単一行入力</td></tr>
+    <tr><td>&lt;textarea&gt;</td><td>name, rows, cols, placeholder</td><td>"message", 5, 40</td><td>複数行入力</td></tr>
+    <tr><td>&lt;button&gt;</td><td>type, value</td><td>"submit", "reset"</td><td>ボタン</td></tr>
+    <tr><td>&lt;select&gt;</td><td>name</td><td>"country"</td><td>プルダウン</td></tr>
+    <tr><td>&lt;option&gt;</td><td>value, selected</td><td>"jp", selected</td><td>選択肢</td></tr>
+    <tr><td>&lt;label&gt;</td><td>for</td><td>"email"</td><td>入力項目ラベル</td></tr>
+  </tbody>
+</table>
+
+<h2>📌 レイアウト</h2>
+<table>
+  <thead>
+    <tr><th>タグ</th><th>主な属性</th><th>値の例</th><th>説明</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>&lt;div&gt;</td><td>class, id</td><td>"container"</td><td>ブロック要素</td></tr>
+    <tr><td>&lt;section&gt;</td><td>id, class</td><td>"about"</td><td>セクション</td></tr>
+    <tr><td>&lt;header&gt;</td><td>—</td><td>—</td><td>ヘッダー</td></tr>
+    <tr><td>&lt;footer&gt;</td><td>—</td><td>—</td><td>フッター</td></tr>
+    <tr><td>&lt;nav&gt;</td><td>—</td><td>—</td><td>ナビゲーション</td></tr>
+    <tr><td>&lt;article&gt;</td><td>—</td><td>—</td><td>記事単位</td></tr>
+    <tr><td>&lt;main&gt;</td><td>—</td><td>—</td><td>主要部分</td></tr>
+  </tbody>
+</table>
+
+<h2>📌 テーブル</h2>
+<table>
+  <thead>
+    <tr><th>タグ</th><th>主な属性</th><th>値の例</th><th>説明</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>&lt;table&gt;</td><td>border</td><td>"1"</td><td>表全体</td></tr>
+    <tr><td>&lt;tr&gt;</td><td>—</td><td>—</td><td>行</td></tr>
+    <tr><td>&lt;th&gt;</td><td>scope</td><td>"col", "row"</td><td>見出しセル</td></tr>
+    <tr><td>&lt;td&gt;</td><td>colspan, rowspan</td><td>2, 3</td><td>データセル</td></tr>
+  </tbody>
+</table>
+
+<h2>📌 特殊</h2>
+<table>
+  <thead>
+    <tr><th>タグ</th><th>主な属性</th><th>値の例</th><th>説明</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>&lt;!DOCTYPE&gt;</td><td>—</td><td>—</td><td>HTML宣言</td></tr>
+    <tr><td>&lt;meta&gt;</td><td>charset, name, content</td><td>"utf-8", "description"</td><td>メタ情報</td></tr>
+    <tr><td>&lt;link&gt;</td><td>rel, href</td><td>"stylesheet", "style.css"</td><td>CSS読み込み</td></tr>
+    <tr><td>&lt;script&gt;</td><td>src, defer</td><td>"main.js", defer</td><td>JS読み込み</td></tr>
+  </tbody>
+</table>
+</body>
+</html>
